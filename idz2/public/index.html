@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота MongoDB Node.js</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Лабораторна робота MongoDB</h1>
+    <h2>Варіант 6 — Пункт прокату автомобілів</h2>
+
+    <div class="block">
+        <h3>1. Дохід з прокату станом на обрану дату</h3>
+
+        <form id="incomeForm">
+            <label for="income_date">Оберіть дату:</label>
+
+            <input 
+                type="date" 
+                id="income_date" 
+                required
+            >
+
+            <button type="submit">Показати дохід</button>
+
+            <button type="button" onclick="showIncomeHistory()">
+                Показати збережений результат
+            </button>
+        </form>
+
+        <div id="incomeResult" class="result"></div>
+        <div id="incomeHistory" class="history"></div>
+    </div>
+
+    <div class="block">
+        <h3>2. Автомобілі з пробігом меншим за вказаний</h3>
+
+        <form id="mileageForm">
+            <label for="mileage">Введіть пробіг:</label>
+
+            <input 
+                type="number" 
+                id="mileage" 
+                placeholder="Наприклад 100000" 
+                required
+            >
+
+            <button type="submit">Знайти автомобілі</button>
+
+            <button type="button" onclick="showMileageHistory()">
+                Показати збережений результат
+            </button>
+        </form>
+
+        <div id="mileageResult" class="result"></div>
+        <div id="mileageHistory" class="history"></div>
+    </div>
+
+    <div class="block">
+        <h3>3. Наявні марки автомобілів</h3>
+
+        <button onclick="loadBrands()">Показати марки</button>
+
+        <button type="button" onclick="showBrandsHistory()">
+            Показати збережений результат
+        </button>
+
+        <div id="brandsResult" class="result"></div>
+        <div id="brandsHistory" class="history"></div>
+    </div>
+</div>
+
+<script src="scripts.js"></script>
+
+</body>
+</html>

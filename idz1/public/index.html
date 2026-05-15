@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бібліотека Node.js</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h3>Книги зазначеного видавництва:</h3>
+
+    <form id="publisherForm">
+        <label for="publisher">Оберіть видавництво:</label>
+        <select id="publisher" name="publisher"></select>
+        <input type="submit" value="Пошук">
+    </form>
+
+    <h3>Книги, журнали і газети за обраний період:</h3>
+
+    <form id="periodForm">
+        <label for="year_from">Від:</label>
+        <input type="number" id="year_from" name="year_from">
+
+        <label for="year_to">До:</label>
+        <input type="number" id="year_to" name="year_to">
+
+        <input type="submit" value="Пошук">
+    </form>
+
+    <h3>Книги зазначеного автора:</h3>
+
+    <form id="authorForm">
+        <label for="author">Оберіть автора:</label>
+        <select id="author" name="author"></select>
+        <input type="submit" value="Пошук">
+    </form>
+
+    <div id="result"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

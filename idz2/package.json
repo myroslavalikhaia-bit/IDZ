@@ -1,0 +1,14 @@
+{
+  "name": "car-rental-mongodb-node",
+  "version": "1.0.0",
+  "description": "Лабораторна робота MongoDB на Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "mongodb": "^7.2.0"
+  }
+}
